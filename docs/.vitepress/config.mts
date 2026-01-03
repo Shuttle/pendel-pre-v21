@@ -9,18 +9,18 @@ import { defineConfig } from "vitepress";
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
   title: "Shuttle",
-  description: "Shuttle Documentation",
-  base: "/",
+  description: "Shuttle Documentation (pre-v21)",
+  base: "/pendel-pre-v21",
   lang: "en-US",
   head: [["link", { rel: "shortcut icon", href: "/favicon.ico" }]],
   ignoreDeadLinks: "localhostLinks",
   themeConfig: {
-    siteTitle: "Shuttle Documentation",
+    siteTitle: "Shuttle (pre-v21)",
     search: {
       provider: "local",
     },
     socialLinks: [
-      { icon: "github", link: "https://github.com/Shuttle/Pendel" },
+      { icon: "github", link: "https://github.com/Shuttle/pendel-pre-v21" },
       { icon: "discord", link: "https://discord.gg/J2suHcy2x8" },
     ],
     logo: "/logo.svg",
